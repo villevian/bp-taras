@@ -30,7 +30,7 @@ h1{font-size:28px;line-height:1.2;margin:6px 0 8px}h2{font-size:20px;margin:0 0 
 .hist div{flex:0 0 34px;background:#c9d7f5;border-radius:6px 6px 0 0;position:relative}.hist div.cur{background:#4a78e0}
 .hist div span{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-size:10px;color:#6a7590;white-space:nowrap}
 .hist div em{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:11px;font-style:normal;font-weight:700}
-.stat{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.stat div{flex:1 1 140px;background:#f7f9fd;border-radius:12px;padding:10px 12px}
+.stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}.stat div{min-width:0;background:#f7f9fd;border-radius:12px;padding:10px 12px}
 .stat b{display:block;font-size:20px}.stat span{font-size:12px;color:#6a7590}
 ul{padding-left:20px;margin:6px 0}li{margin:4px 0}
 .ok li::marker{content:"✓  ";color:#2f9d5b;font-weight:700}
@@ -53,7 +53,7 @@ footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
 <div class="card"><h2>Where you are now</h2>
 <div class="scale"><div class="fill" data-w="33.3" style="width:0"></div><span class="dot" style="left:33.3%" title="23.11 · B1"></span>
 <div class="pin now" style="left:33.3%">You · B1</div><div class="pin goal" style="left:83.3%">Goal · B2+ by Dec 2027</div></div>
-<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div><div class="path">📍 Start 23.11 <b>B1</b> <i>→</i> Now 26.11 <b>B1</b></div>
+<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div>
 <h3>By skill</h3><div class="sk"><span>Speaking with people</span><div class="bar"><i data-w="46.7" style="width:0;background:#f5c04a"></i></div><b>B1</b></div><div class="sk"><span>Vocabulary</span><div class="bar"><i data-w="41.7" style="width:0;background:#f5c04a"></i></div><b>B1</b></div><div class="sk"><span>Grammar accuracy</span><div class="bar"><i data-w="25.0" style="width:0;background:#ff9a6b"></i></div><b>B1−</b></div><div class="sk"><span>Fluency</span><div class="bar"><i data-w="33.3" style="width:0;background:#f5c04a"></i></div><b>B1</b></div><div class="sk"><span>Pronunciation</span><div class="bar"><i data-w="30.0" style="width:0;background:#ff9a6b"></i></div><b>B1−</b></div>
 <p class="muted">AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. The grey mark is your first meeting.</p></div>
 
@@ -61,7 +61,7 @@ footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
 <div class="grid"><div><div class="big">118<small>words / min</small></div>
 <div class="zone"><b style="left:52.8%"></b><b class="raw" style="left:65.6%"></b></div><div class="zl"><span style="left:16%">&lt; 60 slow</span><span style="left:44%">60–100 B1</span><span style="left:67%">100–140 B2</span><span style="left:89%">140+ fluent</span></div><div class="leg">▌ your real pace without uh (≈95) · ┆ total with uh (118)</div>
 <div class="stat"><div><b>15</b><span>uh / um per 100 words · goal &lt; 8</span></div><div><b>≈95</b><span>words / min without uh</span></div><div><b>19%</b><span>of the lesson you spoke · goal 60%</span></div></div></div>
-<div><div class="muted">Speed by lesson</div><div class="hist"><div class="" style="height:67%"><em>95</em><span>23.11</span></div><div class="cur" style="height:84%"><em>118</em><span>26.11</span></div></div><p class="muted" style="margin-top:26px">Faster than on 23.11 because the answers were longer. Today I explained a lot of grammar, so you spoke less: only 19% of the lesson.</p></div></div>
+<div><div class="muted">Your speaking speed progress</div><div class="hist"><div class="" style="height:67%"><em>95</em><span>23.11</span></div><div class="cur" style="height:84%"><em>118</em><span>26.11</span></div></div><div style="height:22px"></div></div></div>
 <div class="tip"><b>Your speed is fine.</b> About every 7th word was <i>uh</i>. Try a silent pause, or a thinking phrase: <i>Let me think… / Well…</i></div></div>
 
 <div class="grid"><div class="card"><h2>Better since last time</h2><ul class="ok"><li>You saw and accepted the corrections at once: <i>Now I see it, and it’s cool.</i></li><li>You fixed <i>if we talk</i> → <i>if we are talking</i> after one question.</li><li>You built your own anchor: <i>try to</i> = effort.</li><li>You noticed when you watched the video at 0.9 speed and then at normal speed. Good strategy.</li></ul></div>
