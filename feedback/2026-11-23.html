@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lesson feedback · 23 November 2026</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7fb;color:#1d2433;font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:28px 18px 60px}
+header{background:linear-gradient(135deg,#eef4ff,#fdf3ff);border:1px solid #e3e8f4;border-radius:22px;padding:26px 24px}
+.kick{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#5b6b8c;font-weight:600}
+h1{font-size:28px;line-height:1.2;margin:6px 0 8px}h2{font-size:20px;margin:0 0 12px}h3{font-size:16px;margin:18px 0 6px}
+.lead{font-size:17px;color:#344055;margin:0}
+.card{background:#fff;border:1px solid #e6e9f1;border-radius:18px;padding:22px;margin-top:16px;box-shadow:0 1px 2px rgba(20,30,60,.04)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){.grid{grid-template-columns:1fr}h1{font-size:24px}}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;background:#eef2fb;color:#3b4d78}
+.muted{color:#6a7590;font-size:14px}
+/* level scale */
+.scale{position:relative;margin:34px 6px 8px;height:14px;border-radius:99px;background:linear-gradient(90deg,#ffe3d6,#fff1c7 35%,#dff3e4 70%,#d9ecff)}
+.scale .fill{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,#ff9a6b,#f5c04a,#4cbf7a);opacity:.9;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.ticks{display:flex;justify-content:space-between;margin:8px 0 0;font-size:12px;color:#6a7590;font-weight:600}
+.pin{position:absolute;top:-30px;transform:translateX(-50%);font-size:12px;font-weight:700;white-space:nowrap;transition:left 1.2s cubic-bezier(.2,.8,.2,1)}
+.pin.now{color:#1d2433}.pin.now:after{content:"";display:block;width:3px;height:22px;background:#1d2433;margin:2px auto 0;border-radius:2px}
+.pin.goal{color:#7a3fd1}.pin.goal:after{content:"";display:block;width:0;height:22px;border-left:3px dashed #7a3fd1;margin:2px auto 0}
+.pin.old{color:#9aa4bb;font-weight:600}.pin.old:after{content:"";display:block;width:2px;height:22px;background:#c5cbe0;margin:2px auto 0}
+.sk{display:grid;grid-template-columns:150px 1fr 48px;align-items:center;gap:10px;margin:9px 0;font-size:14px}
+.bar{height:9px;border-radius:99px;background:#eef1f7;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;transition:width 1.2s}
+/* speed */
+.big{font-size:44px;font-weight:800;line-height:1}.big small{font-size:15px;font-weight:600;color:#6a7590;margin-left:4px}
+.zone{position:relative;height:12px;border-radius:99px;margin:16px 0 6px;background:linear-gradient(90deg,#ffe3d6 0 33.3%,#fff1c7 33.3% 55.5%,#dff3e4 55.5% 77.7%,#d9ecff 77.7%)}.zone b.raw{background:none;border-left:3px dashed #1d2433;width:0}
+.zone b{position:absolute;top:-6px;width:4px;height:24px;background:#1d2433;border-radius:2px;transform:translateX(-50%);transition:left 1.2s}
+.zl{position:relative;height:16px;font-size:11px;color:#6a7590}.zl span{position:absolute;transform:translateX(-50%);white-space:nowrap}.leg{font-size:12px;color:#6a7590;margin-top:6px}
+.hist{display:flex;align-items:flex-end;gap:8px;height:70px;margin-top:14px;border-bottom:1px solid #e6e9f1}
+.hist div{flex:0 0 34px;background:#c9d7f5;border-radius:6px 6px 0 0;position:relative}.hist div.cur{background:#4a78e0}
+.hist div span{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);font-size:10px;color:#6a7590;white-space:nowrap}
+.hist div em{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:11px;font-style:normal;font-weight:700}
+.stat{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.stat div{flex:1 1 140px;background:#f7f9fd;border-radius:12px;padding:10px 12px}
+.stat b{display:block;font-size:20px}.stat span{font-size:12px;color:#6a7590}
+ul{padding-left:20px;margin:6px 0}li{margin:4px 0}
+.ok li::marker{content:"✓  ";color:#2f9d5b;font-weight:700}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;margin-top:6px}
+th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#6a7590;padding:8px 10px;border-bottom:1px solid #e6e9f1}
+td{padding:10px;border-bottom:1px solid #f0f2f7;vertical-align:top}
+td.bad{color:#b3261e;background:#fff5f4}td.good{color:#1e7a45;background:#f2fbf5}td.p{font-weight:600;width:24%}
+.tbl{overflow-x:auto}
+details{border:1px solid #e6e9f1;border-radius:14px;padding:4px 16px;margin:10px 0;background:#fff}
+summary{cursor:pointer;font-weight:700;padding:10px 0;list-style:none;display:flex;justify-content:space-between}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:#4a78e0;font-size:20px;line-height:1}details[open] summary:after{content:"–"}
+.ua{color:#6a7590;font-size:13px}
+.tip{background:#f4f0ff;border-radius:12px;padding:12px 14px;margin-top:12px;font-size:15px}
+pre.pr{white-space:pre-wrap;background:#f7f9fd;border:1px solid #e6e9f1;border-radius:12px;padding:14px;font:14px/1.55 inherit;font-family:inherit;margin:10px 0}.cp{border:0;background:#4a78e0;color:#fff;font-weight:700;border-radius:10px;padding:11px 16px;min-height:44px;cursor:pointer}.cp+a{margin-left:12px;color:#4a78e0;font-weight:600}
+nav.top{display:flex;justify-content:space-between;margin:0 0 12px}nav.top a{color:#4a78e0;font-weight:700;text-decoration:none;padding:10px 4px;min-height:44px}
+footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
+</style></head><body><div class="wrap">
+<nav class="top"><a href="../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a><a href="index.html">📅 All feedback</a></nav><header><div class="kick">Lesson feedback · 23 November 2026</div><h1>First meeting: your goals and our plan</h1><p class="lead">Our first meeting. You understood me when I spoke fast on purpose, and you kept a natural small talk going. Your goal is clear: tech interviews in English at the start of 2028, B2+ in about a year. The main gap is grammar that doesn’t stay in your memory, so we will practise it in speaking, again and again, not only learn the rules.</p></header>
+
+<div class="card"><h2>Where you are now</h2>
+<div class="scale"><div class="fill" data-w="33.3" style="width:0"></div>
+<div class="pin now" style="left:33.3%">You · B1</div><div class="pin goal" style="left:83.3%">Goal · B2+ by Dec 2027</div></div>
+<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div>
+<h3>By skill</h3><div class="sk"><span>Speaking with people</span><div class="bar"><i data-w="41.7" style="width:0;background:#f5c04a"></i></div><b>B1</b></div><div class="sk"><span>Vocabulary</span><div class="bar"><i data-w="41.7" style="width:0;background:#f5c04a"></i></div><b>B1</b></div><div class="sk"><span>Grammar accuracy</span><div class="bar"><i data-w="25.0" style="width:0;background:#ff9a6b"></i></div><b>B1−</b></div><div class="sk"><span>Fluency</span><div class="bar"><i data-w="33.3" style="width:0;background:#f5c04a"></i></div><b>B1</b></div><div class="sk"><span>Pronunciation</span><div class="bar"><i data-w="33.3" style="width:0;background:#f5c04a"></i></div><b>B1</b></div>
+<p class="muted">Starting point. AI estimate from the recording (CEFR descriptors), checked by your teacher. Most of this meeting was in Ukrainian, so the estimate is approximate.</p></div>
+
+<div class="card"><h2>Your speaking speed</h2>
+<div class="grid"><div><div class="big">95<small>words / min</small></div>
+<div class="zone"><b style="left:49.4%"></b><b class="raw" style="left:52.8%"></b></div><div class="zl"><span style="left:16%">&lt; 60 slow</span><span style="left:44%">60–100 B1</span><span style="left:67%">100–140 B2</span><span style="left:89%">140+ fluent</span></div><div class="leg">▌ your real pace without uh (≈89) · ┆ total with uh (95)</div>
+<div class="stat"><div><b>6</b><span>uh / um per 100 words · goal &lt; 8</span></div><div><b>≈89</b><span>words / min without uh</span></div><div><b>23%</b><span>of the lesson you spoke · goal 60%</span></div></div></div>
+<div><div class="muted">Speed by lesson</div><div class="hist"><div class="cur" style="height:67%"><em>95</em><span>23.11</span></div></div><p class="muted" style="margin-top:26px">First measurement. Short answers, mostly small talk.</p></div></div>
+<div class="tip">A good start for B1. In short answers you sound calm. In longer answers the <i>uh</i>s come back, so next time we measure a longer story.</div></div>
+
+<div class="grid"><div class="card"><h2>Better since last time</h2><ul class="ok"><li>You asked for help the right way: <i>Sorry, I don’t understand. Can you repeat, please?</i></li><li>You answered with natural phrases: <i>Now I understand why. · Very nice city.</i></li><li>You kept the talk going and asked me questions back.</li></ul></div>
+<div class="card"><h2>What you do well</h2><ul class="ok"><li><b>Listening:</b> you understood fast, unfiltered speech in English.</li><li><b>Small talk:</b> weather, family, places: you could talk about all of it.</li><li><b>Clear goals:</b> interviews in 2028, two lessons a week, about one hour of homework.</li><li><b>You know how you learn:</b> rules disappear after 2–3 days, and you can’t read subtitles and listen at the same time. Very useful for planning.</li></ul></div></div>
+
+<div class="card"><h2>What we did</h2><ol><li><b>Your English story:</b> school, university, English at work, films, Duolingo.</li><li><b>Our course:</b> 8 units. Words first, then communication skills, a business skill, writing for Slack and a workshop at the end of every unit.</li><li><b>Homework:</b> about 40–60 minutes, before the lesson. Then in class we talk, not do drills.</li><li><b>Videos:</b> take 2–3 minute clips (stand-up, interviews), not a whole film. Take about 5 phrases from each clip.</li><li><b>AI:</b> prepare what you want to say, then ask AI how to say it better.</li></ol></div>
+
+<div class="card"><h2>What to work on</h2><p class="muted">Patterns that came up several times, not single slips.</p>
+<div class="tbl"><table><tr><th>Pattern</th><th>You said</th><th>Better</th></tr><tr><td class="p">1. Past tense</td><td class="bad">I don’t study English at some courses. I’m studying many words (at school). I am trying to improve my English in university.</td><td class="good">I didn’t take any courses. I learned a lot of words at school. I tried to improve my English at university.</td></tr><tr><td class="p">2. It didn’t help</td><td class="bad">it’s not have some good profit</td><td class="good">it didn’t help much</td></tr><tr><td class="p">3. near, not nearly</td><td class="bad">It’s nearly from my place. It’s very nearly.</td><td class="good">It’s near the place where I was born. It’s very close.</td></tr><tr><td class="p">4. a / an</td><td class="bad">I have aunt. It was a very great day.</td><td class="good">I have an aunt. It was a great day. <span class="ua">great уже = дуже</span></td></tr><tr><td class="p">5. for + time</td><td class="bad">My brother lived in Smila around 5 years.</td><td class="good">My brother lived in Smila for about 5 years.</td></tr><tr><td class="p">6. Family words</td><td class="bad">titka → uncle</td><td class="good">aunt = тітка · uncle = дядько</td></tr></table></div>
+<div class="tip">When you talk about your past (school, university, last year), every verb goes into the past: <i>learned, tried, didn’t take</i>.</div></div>
+
+<div class="card"><h2>Rules card</h2><p class="muted">Open a rule when you do homework.</p><details><summary>1. Past simple</summary><ul><li>Finished time (at school, last year, 5 years ago) → past: <i>I learned, I tried, I lived</i>.</li><li>Negative: <b>didn’t + verb</b>: <i>I didn’t take any courses.</i></li><li><i>I’m studying</i> = now, these days. Not for your school years.</li></ul></details><details><summary>2. near / nearly</summary><ul><li><b>near</b> = близько: <i>near Zvenyhorodka, near my home</i>.</li><li><b>nearly</b> = майже: <i>nearly 5 years, nearly finished</i>.</li></ul></details><details><summary>3. for + a period</summary><p><i>I lived there <b>for</b> 5 years. I’ve worked here <b>for</b> two years.</i> <span class="ua">протягом</span></p></details><details><summary>4. Asking for help</summary><ul><li><i>Sorry, could you repeat that, please?</i></li><li><i>Could you speak a bit more slowly?</i></li><li><i>What does … mean?</i></li><li><i>How do you say … in English?</i></li></ul></details></div>
+
+<div class="card"><h2>Next lesson</h2><p style="margin:0"><b>Thursday, 26 November.</b> Unit 1: transferable skills.</p></div>
+<footer>Valentyna Hordiienko · Middle Learning Architect</footer>
+</div><script>function cpy(b){const t=b.parentElement.querySelector('pre').innerText;navigator.clipboard.writeText(t).then(()=>{b.textContent='Copied ✓';setTimeout(()=>b.textContent='Copy prompt',1500)})}requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll('[data-w]').forEach(e=>e.style.width=e.dataset.w+'%'),120))</script></body></html>
