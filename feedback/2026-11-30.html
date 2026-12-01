@@ -16,7 +16,8 @@ h1{font-size:28px;line-height:1.2;margin:6px 0 8px}h2{font-size:20px;margin:0 0 
 .pin{position:absolute;top:-30px;transform:translateX(-50%);font-size:12px;font-weight:700;white-space:nowrap;transition:left 1.2s cubic-bezier(.2,.8,.2,1)}
 .pin.now{color:#1d2433}.pin.now:after{content:"";display:block;width:3px;height:22px;background:#1d2433;margin:2px auto 0;border-radius:2px}
 .pin.goal{color:#7a3fd1}.pin.goal:after{content:"";display:block;width:0;height:22px;border-left:3px dashed #7a3fd1;margin:2px auto 0}
-.pin.old{color:#9aa4bb;font-weight:600}.pin.old:after{content:"";display:block;width:2px;height:22px;background:#c5cbe0;margin:2px auto 0}
+.dot{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#fff;border:2px solid #9aa4bb}
+.path{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:#4a5570;margin:4px 0 14px}.path b{color:#1d2433}.path i{font-style:normal;color:#9aa4bb}
 .sk{display:grid;grid-template-columns:150px 1fr 48px;align-items:center;gap:10px;margin:9px 0;font-size:14px}
 .bar{height:9px;border-radius:99px;background:#eef1f7;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;transition:width 1.2s}
 /* speed */
@@ -49,9 +50,9 @@ footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
 <nav class="top"><a href="../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a><a href="index.html">📅 All feedback</a></nav><header><div class="kick">Lesson feedback · 30 November 2026</div><h1>Transferable skills: building words</h1><p class="lead">A strong lesson. You guessed most new words from patterns you already know and fixed your homework mistakes almost without help. Your main focus now: verbs (past tense, “I am + verb”, “I’ll”).</p></header>
 
 <div class="card"><h2>Where you are now</h2>
-<div class="scale"><div class="fill" data-w="36.7" style="width:0"></div><div class="pin old" style="left:33.3%">23.11</div><div class="pin old" style="left:33.3%">26.11</div>
+<div class="scale"><div class="fill" data-w="36.7" style="width:0"></div><span class="dot" style="left:33.3%" title="23.11 · B1"></span><span class="dot" style="left:33.3%" title="26.11 · B1"></span>
 <div class="pin now" style="left:36.7%">You · B1</div><div class="pin goal" style="left:83.3%">Goal · B2+ by Dec 2027</div></div>
-<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div>
+<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div><div class="path">📍 Start 23.11 <b>B1</b> <i>→</i> 26.11 <b>B1</b> <i>→</i> Now 30.11 <b>B1</b></div>
 <h3>By skill</h3><div class="sk"><span>Speaking with people</span><div class="bar"><i data-w="50.0" style="width:0;background:#4cbf7a"></i></div><b>B1+</b></div><div class="sk"><span>Vocabulary</span><div class="bar"><i data-w="50.0" style="width:0;background:#4cbf7a"></i></div><b>B1+</b></div><div class="sk"><span>Grammar accuracy</span><div class="bar"><i data-w="28.3" style="width:0;background:#ff9a6b"></i></div><b>B1−</b></div><div class="sk"><span>Fluency</span><div class="bar"><i data-w="33.3" style="width:0;background:#f5c04a"></i></div><b>B1</b></div><div class="sk"><span>Pronunciation</span><div class="bar"><i data-w="33.3" style="width:0;background:#f5c04a"></i></div><b>B1</b></div>
 <p class="muted">AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. The grey marks will show your earlier lessons, so you can see the line move.</p></div>
 
