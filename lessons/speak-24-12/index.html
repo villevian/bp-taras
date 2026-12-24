@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Speaking games · 24 December · Taras</title>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f2330;--mut:#6b7080;--line:#e3e5ee;--bg:#f7f8fc;--card:#fff;--acc:#3f43a8;--acc2:#eef0ff;--ok:#2e7d4f;--okb:#eaf7ee;--bad:#b03a2e;--badb:#fdecea;--warm:#f2b631;--warmb:#fff7e3}
+*{box-sizing:border-box}body{margin:0;font:16.5px/1.5 "Fira Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:#fff;border-bottom:1px solid var(--line);padding:14px 20px 0;position:sticky;top:0;z-index:5}
+h1{font-size:21px;margin:0 0 2px}header .sub{color:var(--mut);font-size:14px;margin-bottom:10px}
+nav{display:flex;gap:6px;flex-wrap:wrap;padding-bottom:10px}nav button{border:1.5px solid var(--line);background:#fff;border-radius:18px;padding:5px 13px;font:500 14px inherit;font-family:inherit;cursor:pointer;color:var(--ink)}
+nav button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+main{max-width:980px;margin:0 auto;padding:18px 18px 120px}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+.goal{background:var(--acc2);border-color:#d5d8f5}.warm{background:var(--warmb);border-color:#f3dfa6}
+.big{font-size:26px;font-weight:600;line-height:1.3}.huge{font-size:34px;font-weight:700;color:var(--acc)}
+.mut{color:var(--mut);font-size:14px}.tag{display:inline-block;padding:2px 10px;border-radius:12px;background:var(--acc2);color:var(--acc);font-size:13px;font-weight:500;margin:2px 4px 2px 0}
+.btn{border:0;background:var(--acc);color:#fff;border-radius:10px;padding:9px 16px;font:500 15px inherit;font-family:inherit;cursor:pointer;margin:4px 6px 4px 0}
+.btn.l{background:#fff;color:var(--acc);border:1.5px solid #cfd2f2}.btn.g{background:var(--ok)}.btn.r{background:#fff;color:var(--bad);border:1.5px solid #efc4bf}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.timer{font:700 30px/1 "Fira Sans";color:var(--acc);min-width:70px}.timer.low{color:var(--bad)}
+.hide{display:none}.reveal{background:var(--okb);border-radius:10px;padding:10px 14px;margin-top:10px}
+.slack{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;gap:10px}
+.av{width:36px;height:36px;border-radius:8px;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+.who{font-weight:600}.tm{color:var(--mut);font-size:13px;margin-left:6px}
+.score{font-weight:600;color:var(--ok)}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;font-size:15px}
+.wrong{color:var(--bad);text-decoration:line-through}.right{color:var(--ok);font-weight:600}
+.chips span{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:3px 11px;margin:3px;font-size:14px}
+.taboo{border:2px solid var(--acc);border-radius:16px;padding:18px;text-align:center;background:#fff}
+.taboo .forb{color:var(--bad);font-weight:600;margin-top:8px}
+textarea,input[type=text]{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:9px 11px;font:15.5px inherit;font-family:inherit}
+#errbar{position:fixed;right:14px;bottom:14px;z-index:20}#errbtn{border-radius:22px;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+#errpanel{position:fixed;right:14px;bottom:66px;width:min(420px,94vw);max-height:70vh;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 30px rgba(0,0,0,.15);padding:14px;z-index:20;display:none}
+#errpanel.on{display:block}#errpanel select{border:1.5px solid var(--line);border-radius:8px;padding:6px;font-family:inherit}
+.pat{display:flex;justify-content:space-between;font-size:14px;border-bottom:1px dashed var(--line);padding:3px 0}
+footer{color:var(--mut);font-size:13px;text-align:center;margin-top:30px}
+.step{counter-increment:s}.kbd{border:1px solid var(--line);border-radius:6px;padding:0 6px;font-size:13px;background:#fafafa}
+</style>
+</head>
+<body>
+<header>
+<h1>🎮 Speaking games · Thursday 24 December</h1>
+<div class="sub">Taras · B1 → B2 · Words from 17.12 and 21.12 · Grammar: the past for finished things</div>
+<nav id="nav"></nav>
+</header>
+<main>
+
+<!-- 0 START -->
+<section id="s0">
+<div class="card goal"><b>🎯 Today:</b> speak a lot, use the words from the last two lessons <i>without looking</i>, and clean one habit: <b>the past for finished things</b> (<i>20 years ago I <s>buy</s> bought…</i>).
+<div class="mut" style="margin-top:6px">Your route: B1 now → B2 → B2+ by December 2027. B2 means: long answers, the right tense almost every time, natural phrases instead of word-by-word translation.</div></div>
+<div class="card"><div class="mut">Warm-up · homework</div>
+<div class="big">Did you get a chance to finish the homework?</div>
+<div class="chips" style="margin-top:10px"><span>If yes → Which part was the hardest? Which phrase will you really use?</span><span>If no → What stopped you? Which part did you manage to do?</span><span>Tell me about Pause &amp; respond: what did Jake say?</span></div>
+<p class="mut">Answer in full sentences. Finished things → past: <i>I did… I didn’t have time… The internet went down…</i></p></div>
+<div class="card"><b>The words we play with today</b>
+<p class="mut" style="margin:4px 0">17.12 · networking (homework)</p><div class="chips" id="v17"></div>
+<p class="mut" style="margin:8px 0 4px">21.12 · Slack</p><div class="chips" id="v21"></div>
+<p class="mut" style="margin:8px 0 4px">21.12 · grammar</p><div class="chips"><span>used to + verb</span><span>be used to + -ing</span><span>get used to + -ing</span></div></div>
+</section>
+
+<!-- 1 SLACK SIMULATOR -->
+<section id="s1">
+<div class="card goal"><b>1 · Slack simulator.</b> A message pops up. You answer <b>aloud, at once</b>, Slack style: short, natural, with an abbreviation or a phrase from our list. Then compare with the <b>B2 reply</b>.</div>
+<div class="row"><span class="timer" id="t1">20</span><button class="btn" onclick="S1.next()">▶ Next message</button><button class="btn l" onclick="S1.hint()">💡 Hint</button><button class="btn l" onclick="S1.show()">B2 reply</button>
+<button class="btn g" onclick="S1.mark(1)">✓ Used a target</button><button class="btn r" onclick="S1.mark(0)">✗ Missed</button><span class="score" id="sc1"></span></div>
+<div id="m1" style="margin-top:12px"></div>
+<div id="h1" class="mut hide" style="margin-top:6px"></div>
+<div id="r1" class="reveal hide"></div>
+</section>
+
+<!-- 2 ETA OR DEADLINE -->
+<section id="s2">
+<div class="card goal"><b>2 · ETA or deadline?</b> Say which one it is — and <b>why</b>, in one sentence.</div>
+<div class="card warm"><b>Deadline</b> = the latest time something <b>must</b> be done (a rule, a contract, an agreement). <i>The deadline is Friday.</i> · <i>We missed the deadline.</i><br>
+<b>ETA</b> = when we <b>expect</b> something to be ready or to arrive (an estimate, it can change). <i>What’s the ETA on the fix?</i> · <i>ETA: around 3 pm.</i></div>
+<div class="row"><button class="btn" onclick="S2.next()">▶ Next situation</button><button class="btn l" onclick="S2.show()">Answer</button><span class="mut" id="n2"></span></div>
+<div class="card big" id="m2" style="min-height:80px"></div><div id="r2" class="reveal hide"></div>
+<div class="card"><b>B2 step:</b> make it a real Slack line. <i>“The deadline for the contract is Friday, so the ETA for the fix has to be Thursday EOD at the latest.”</i></div>
+</section>
+
+<!-- 3 TABOO -->
+<section id="s3">
+<div class="card goal"><b>3 · Taboo.</b> Explain the phrase <b>without</b> saying it or the red words. Your partner guesses. 60 seconds per round. Then swap roles.</div>
+<div class="row"><span class="timer" id="t3">60</span><button class="btn" onclick="S3.start()">▶ Start round</button><button class="btn g" onclick="S3.got()">✓ Guessed</button><button class="btn l" onclick="S3.skip()">Skip</button>
+<label class="mut"><input type="checkbox" id="hide3" onchange="S3.render()"> Hide card (Taras guesses)</label><span class="score" id="sc3"></span></div>
+<div id="c3" style="margin-top:12px"></div>
+<div class="card"><b>Useful frames:</b> <i>It’s what you do when… · It’s a phrasal verb that means… · You say it when you want to… · The opposite is… · For example, in a stand-up you might say…</i></div>
+</section>
+
+<!-- 4 STORY CHAIN -->
+<section id="s4">
+<div class="card goal"><b>4 · Story chain: “A crazy release day”.</b> We build one story together. Each turn: draw a card, add 1–2 sentences, use the word. <b>It already happened → past:</b> <i>we deployed, it crashed, I decided to…</i> If the logic breaks, the one who broke it explains.</div>
+<div class="row"><button class="btn" onclick="S4.draw()">🃏 Draw a card</button><span class="mut" id="n4"></span><button class="btn l" onclick="S4.reset()">New story</button></div>
+<div class="card" style="text-align:center"><div class="huge" id="c4">?</div><div class="mut" id="w4"></div></div>
+<div class="card"><b>Story so far (one line per turn, optional):</b><textarea id="story" rows="5" placeholder="It was Friday, 4 pm. We were in the midst of a release when…"></textarea>
+<div class="mut">Starters: <i>It was Friday, 4 pm… · Everything looked fine until… · Suddenly… · So I decided to… · In the end…</i></div></div>
+</section>
+
+<!-- 5 PAST RESCUE -->
+<section id="s5">
+<div class="card goal"><b>5 · Clean it: the past for finished things.</b> This is your most frequent mistake in the last three lessons (15.12, 17.12, 21.12). Real sentences from our lessons — say them <b>correctly</b>, aloud, then check.</div>
+<div class="card warm"><b>The rule:</b><br>
+⏱ Finished time (<i>20 years ago, yesterday, last week, when I was a kid, in my previous job</i>) → <b>past simple</b>: <i>I bought, we decided, I lived</i>.<br>
+🔁 A habit now → present simple, <b>no “am”</b>: <i>I check in with the team every morning</i> (not <s>I am check in</s>).<br>
+➡ <b>decide / plan / want / try + to + verb</b>: <i>we decided <b>to</b> buy</i>, <i>we planned <b>to</b> go</i>.<br>
+👩 <b>she / he + -s</b>: <i>my wife <b>has</b></i>, <i>she <b>agrees</b></i>.</div>
+<div id="m5"></div>
+<div class="card"><b>Quick fire:</b> I say a verb — you say the past and a sentence about <b>your</b> week. <button class="btn l" onclick="S5.verb()">Next verb</button> <span class="huge" id="v5"></span> <span class="mut" id="p5"></span></div>
+</section>
+
+<!-- 6 TWO TRUTHS -->
+<section id="s6">
+<div class="card goal"><b>6 · Two truths and a lie: your career.</b> Say three sentences about yourself — two true, one false. Use <b>used to / be used to / get used to</b>. Your partner guesses the lie and asks follow-up questions.</div>
+<div class="card warm"><table>
+<tr><th>Form</th><th>Meaning</th><th>Example</th></tr>
+<tr><td><b>used to + verb</b></td><td>a past habit, not now</td><td>I <b>used to work</b> nights. (Now I don’t.)</td></tr>
+<tr><td><b>be used to + -ing</b></td><td>it’s normal for me now</td><td>I’m <b>used to working</b> with Jira.</td></tr>
+<tr><td><b>get used to + -ing</b></td><td>it’s becoming normal</td><td>I’m still <b>getting used to</b> managing people.</td></tr></table>
+<div class="mut">⚠ Not <s>I’m used to work</s> → <i>I’m used to working</i>. Not <s>I use to</s> → <i>I used to</i>.</div></div>
+<div class="row"><button class="btn" onclick="S6.idea()">💡 Give me a topic</button><span class="big" id="i6"></span></div>
+<div class="card"><b>Follow-up questions (your partner):</b><div class="chips" id="f6"></div></div>
+</section>
+
+<!-- 7 FINISH -->
+<section id="s7">
+<div class="card goal"><b>7 · Finish: a Slack update for your team.</b> Three lines, at least three abbreviations, at least one phrase from 17.12. What you did, what’s in progress, what’s next.</div>
+<textarea id="upd" rows="5" placeholder="Quick update from me 👇"></textarea>
+<div id="chk7" class="card" style="margin-top:8px"></div>
+<button class="btn l" onclick="document.getElementById('mod7').classList.toggle('hide')">Compare with a model</button>
+<div id="mod7" class="reveal hide">Quick update from me 👇<br>✅ Yesterday I drilled down on the login bug and found the cause – a config change from last week.<br>🛠 The fix is still WIP – ETA tomorrow EOD. PTAL at the PR when you have a sec.<br>📅 FYI I’m OOO on Friday morning, so I’ll keep you posted here before I log off.</div>
+</section>
+
+<footer>Valentyna Hordiienko · Middle Learning Architect</footer>
+</main>
+
+<div id="errbar"><button class="btn" id="errbtn" onclick="ERR.toggle()">📝 Error log <span id="errn"></span></button></div>
+<div id="errpanel">
+<b>📝 Error log · for the teacher</b><div class="mut">What Taras said → the correct version. Saved on this device. Copy it at the end for the feedback.</div>
+<input type="text" id="e_said" placeholder="He said…" style="margin-top:8px"><input type="text" id="e_ok" placeholder="Correct…" style="margin-top:6px">
+<div class="row" style="margin-top:6px"><select id="e_tag"><option>past for finished</option><option>I am + verb</option><option>he/she + -s</option><option>to / -ing</option><option>article</option><option>word choice / calque</option><option>preposition</option><option>word order</option><option>pronunciation</option></select>
+<button class="btn" onclick="ERR.add()">Add</button><button class="btn l" onclick="ERR.copy()">Copy all</button></div>
+<div id="e_pat" style="margin:8px 0"></div><div id="e_list"></div>
+<button class="btn r" style="margin-top:8px" onclick="ERR.clear()">Clear</button>
+</div>
+
+<script>
+const $=s=>document.querySelector(s),R=a=>a[Math.floor(Math.random()*a.length)];
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const TABS=["0 Start","1 Slack simulator","2 ETA or deadline","3 Taboo","4 Story chain","5 Clean it","6 Two truths","7 Finish"];
+const nav=$('#nav');TABS.forEach((t,i)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>go(i);nav.appendChild(b)});
+function go(i){document.querySelectorAll('section').forEach((s,k)=>s.classList.toggle('on',k===i));[...nav.children].forEach((b,k)=>b.classList.toggle('on',k===i));try{localStorage.setItem('sp2412:tab',i)}catch(e){}scrollTo(0,0)}
+let t0=0;try{t0=+localStorage.getItem('sp2412:tab')||0}catch(e){}go(t0);
+
+const V17=["get the hang of","dive straight in","ease your way into","reach out (to)","follow up (with)","check in (with)","touch base","get back to","keep it brief / simple / constructive","in the midst of","butt in","drill down (on)","latch onto","keep it professional","stick to","social embarrassment","a critical part of","open doors","look up to","come up with","be stuck (with)","few / a few / little / a little"];
+const V21=["FYI","EOD","EOW","ETA","OOO","WIP","PTAL","TL;DR","ack","+1","IMO","nit","LGTM","I’m still finding my feet","bear with me","pick your brain","no rush at all","I’ll keep you posted","happy to jump on a call","rather than"];
+$('#v17').innerHTML=V17.map(x=>`<span>${x}</span>`).join('');$('#v21').innerHTML=V21.map(x=>`<span>${x}</span>`).join('');
+
+function timer(el,sec,done){let left=sec;clearInterval(el._t);el.textContent=left;el.classList.remove('low');el._t=setInterval(()=>{left--;el.textContent=left;if(left<=5)el.classList.add('low');if(left<=0){clearInterval(el._t);done&&done()}},1000)}
+
+/* 1 SLACK */
+const P=[["Mark","#4a6fd1"],["Priya","#8e44ad"],["Sam","#c4642a"],["Olena","#2e9b5a"],["Client · Acme","#7a7f8c"]];
+const MSG=[
+["PTAL at my PR, I need it merged by EOD 🙏","ack / LGTM / on it / by EOD","On it 👀 I’ll take a look in the next hour and get back to you before EOD."],
+["The client is asking for an ETA on the fix.","ETA / keep you posted","ETA is tomorrow around noon. I’ll keep you posted if anything changes."],
+["I’m OOO tomorrow, who covers the release?","I can cover / check in with","No worries, I can cover. I’ll check in with QA in the morning and post an update in the thread."],
+["TL;DR please, the thread is huge 😅","TL;DR","TL;DR: the bug is in the date filter rather than in the API, the fix is WIP, ETA Thursday."],
+["Is the migration doc ready?","WIP / EOW","Not yet – it’s still WIP. I’ll share it EOW."],
+["FYI: the prod deploy has moved to Friday.","ack / +1","ack 👍 Thanks for the heads-up."],
+["Any blockers on NW-214?","be stuck / drill down / get back to","I’m a bit stuck with the auth part. I’ll drill down on the logs and get back to you after lunch."],
+["Can we touch base about the Q1 roadmap?","touch base / happy to jump on a call","Sure, happy to jump on a call. Does 3 pm work for you?"],
+["Our new QA lead joined today – say hi 👋","reach out / welcome / bear with","Welcome aboard! 👋 Feel free to reach out if you need anything – we’re all still finding our feet with the new pipeline."],
+["Your last commit broke staging 😬","drill down / keep you posted","Sorry about that – I’m drilling down on it now. I’ll keep you posted."],
+["We haven’t heard from the vendor for a week.","follow up with / check in","I’ll follow up with them today and check in again on Monday if there’s no answer."],
+["Could you review my design doc? No rush.","PTAL / EOW / no rush","Sure, I’ll take a look EOW. Thanks for the no-rush 🙂"],
+["Kafka or SQS – what do you think?","IMO","IMO SQS is enough for now – fewer moving parts. Happy to drill down on it in a call."],
+["Stand-up in 2 min, are you joining?","OOO / WIP / BRB","Joining in a sec! My update: the report is WIP, ETA today EOD."],
+["The new junior keeps asking basic questions.","finding his feet / get the hang of","He’s still finding his feet – give him a week and he’ll get the hang of it."],
+["Can I pick your brain about our CI/CD setup?","happy to jump on a call / pick your brain","Of course! Happy to jump on a call tomorrow. What would you like to drill down on?"],
+["I’m in the midst of a release – can it wait?","no rush at all / in the midst of","No rush at all – get back to me when you’re done."],
+["Who’s going to present the results to the client?","come up with / keep it brief","I can do it. I’ll come up with three slides and keep it brief."],
+["How did the sprint review go yesterday?","past simple / keep it constructive","Honestly, it was a bit messy – we ran out of time. I’ll keep my feedback constructive in the retro."],
+["Do you remember how we set up the old server?","used to","Yes, we used to deploy it manually every Friday night 😬"],
+["How’s the new monitoring tool?","getting used to","I’m still getting used to it, but I like the dashboards."],
+["Can you explain the incident to the CTO?","keep it brief / stick to","Sure. I’ll keep it brief and stick to the facts: what happened, the impact and the fix."],
+["Let’s dive straight into the code review!","dive straight in / ease into","Let’s dive straight in 💪 Or should we ease into it with the small PRs first?"],
+["The client wants to add three features before Friday 🙃","deadline / rather than / IMO","IMO we should move the deadline rather than rush it. I’ll reach out to them today."]];
+const S1={q:shuffle(MSG),i:-1,ok:0,all:0,
+next(){this.i=(this.i+1)%this.q.length;const m=this.q[this.i],p=R(P);$('#m1').innerHTML=`<div class="slack"><div class="av" style="background:${p[1]}">${p[0][0]}</div><div><span class="who">${p[0]}</span><span class="tm">${new Date().toTimeString().slice(0,5)}</span><div class="big" style="font-size:22px;font-weight:500">${m[0]}</div></div></div>`;$('#h1').classList.add('hide');$('#h1').textContent='Target: '+m[1];$('#r1').classList.add('hide');$('#r1').innerHTML='<b>B2 reply:</b> '+m[2];timer($('#t1'),20)},
+hint(){$('#h1').classList.remove('hide')},show(){$('#r1').classList.remove('hide')},
+mark(v){this.all++;this.ok+=v;$('#sc1').textContent=`${this.ok} / ${this.all}`;this.next()}};
+/* 2 ETA */
+const ETA=[["The release is Friday – legal says no later.","deadline","It’s a rule: the latest possible time."],["The build will be ready around 3.","ETA","“Around” = an estimate, it can change."],["The courier says the laptop arrives on Tuesday.","ETA","Expected arrival – it can be late."],["The tax report must be submitted by 31 March.","deadline","“Must… by” = the latest time."],["“I think I’ll finish the fix by lunch.”","ETA","“I think” = an estimate."],["The contract says the MVP is due on 1 June.","deadline","An agreement in a contract."],["Jira shows the hotfix as “due today”.","deadline","Due date = deadline."],["“The pipeline is running, about 20 minutes left.”","ETA","An estimate of when it will finish."],["Talk proposals for the conference close on Monday.","deadline","After Monday you can’t apply."],["“When will you be back?” – “In ten minutes.”","ETA","Expected time of return."],["The client needs the security audit before the investors’ meeting on the 15th.","deadline","A fixed date – it can’t move."],["“New laptops for the team – probably next week.”","ETA","“Probably” = estimate."]];
+const S2={q:shuffle(ETA),i:-1,next(){this.i=(this.i+1)%this.q.length;$('#m2').textContent=this.q[this.i][0];$('#r2').classList.add('hide');$('#n2').textContent=(this.i+1)+' / '+this.q.length},show(){const q=this.q[this.i];if(!q)return;$('#r2').innerHTML=`<b>${q[1]}</b> – ${q[2]}`;$('#r2').classList.remove('hide')}};
+/* 3 TABOO */
+const TAB=[["touch base","talk · meet · contact"],["drill down (on)","detail · deep · analyse"],["ease your way into","slowly · start · gradually"],["follow up (with)","again · after · message"],["WIP","work · progress · finished"],["check in (with)","ask · contact · regularly"],["get the hang of","learn · understand · used"],["dive straight in","start · immediately · jump"],["reach out (to)","contact · write · call"],["get back to","answer · reply · later"],["latch onto","hold · focus · remember"],["butt in","interrupt · talk · rude"],["stick to","follow · plan · keep"],["open doors","opportunity · job · chance"],["look up to","respect · admire · boss"],["come up with","idea · invent · think"],["in the midst of","middle · busy · during"],["pick your brain","ask · expert · idea"],["I’ll keep you posted","update · inform · news"],["bear with me","patient · wait · sorry"],["ETA","time · arrive · estimate"],["TL;DR","short · long · summary"],["PTAL","look · review · please"],["OOO","office · holiday · away"],["social embarrassment","shy · awkward · people"],["a critical part of","important · key · main"],["keep it professional","work · polite · personal"],["get used to","normal · new · habit"]];
+const S3={q:shuffle(TAB),i:0,ok:0,on:false,render(){const c=this.q[this.i%this.q.length];const h=$('#hide3').checked;$('#c3').innerHTML=h?`<div class="taboo"><div class="huge">❓</div><div class="mut">The card is hidden – listen and guess!</div></div>`:`<div class="taboo"><div class="huge">${c[0]}</div><div class="forb">🚫 ${c[1]}</div></div>`},
+start(){this.ok=0;this.on=true;$('#sc3').textContent='0';this.render();timer($('#t3'),60,()=>{this.on=false;$('#c3').innerHTML=`<div class="taboo"><div class="huge">⏰ ${this.ok}</div><div class="mut">Time’s up! Swap roles.</div></div>`})},
+got(){this.ok++;$('#sc3').textContent=this.ok;this.i++;this.render()},skip(){this.i++;this.render()}};S3.render();
+/* 4 STORY */
+const SC=shuffle(V17.concat(V21.filter(x=>!x.includes('rather')),["used to","be used to","get used to","a deadline","an ETA"]).filter(x=>!x.startsWith('few')));
+const S4={i:0,draw(){const w=SC[this.i%SC.length];this.i++;$('#c4').textContent=w;$('#n4').textContent='Turn '+this.i;$('#w4').textContent=this.i%2?'Taras’s turn':'Teacher’s turn'},reset(){this.i=0;$('#c4').textContent='?';$('#n4').textContent='';$('#w4').textContent='';$('#story').value=''}};
+/* 5 PAST */
+const PS=[["20 years ago I buy a Christmas tree.","20 years ago I <b>bought</b> a Christmas tree.","21.12"],["When I live in the village, I just go to the bazaar.","When I <b>lived</b> in the village, I just <b>went</b> to the bazaar.","21.12"],["We decide buy a tree which we can plant.","We <b>decided to buy</b> a tree which we can plant.","21.12"],["We planned go to the market and found what we need.","We <b>planned to go</b> to the market and <b>find</b> what we need.","21.12"],["My wife have more traditions. She agree with me.","My wife <b>has</b> more traditions. She <b>agrees</b> with me.","21.12"],["I am check in with the team every morning.","I <b>check in</b> with the team every morning.","17.12"],["I start my career in a small company.","I <b>started</b> my career in a small company.","17.12"],["I don’t use my previous connections. (about the past)","I <b>didn’t use</b> my previous connections.","15.12"],["Honestly, I am don’t have traditions.","Honestly, I <b>don’t have</b> any traditions.","21.12"],["I can hear you very good.","I can hear you very <b>well</b>.","21.12"],["Her sister coming to us.","Her sister <b>is coming over</b>.","21.12"],["I should to go to some conferences.","I <b>should go</b> to some conferences.","15.12"]];
+$('#m5').innerHTML=PS.map((p,i)=>`<div class="card"><div class="mut">${p[2]} · ${i+1}</div><div style="font-size:19px"><span class="wrong">${p[0]}</span></div><button class="btn l" onclick="this.nextElementSibling.classList.toggle('hide')">Check</button><div class="reveal hide right" style="font-weight:400">✓ ${p[1]}</div></div>`).join('');
+const VB=[["buy","bought"],["go","went"],["decide","decided"],["start","started"],["find","found"],["think","thought"],["take","took"],["make","made"],["choose","chose"],["meet","met"],["forget","forgot"],["plan","planned"],["stop","stopped"],["try","tried"],["bring","brought"],["teach","taught"],["catch","caught"],["spend","spent"],["send","sent"],["lose","lost"],["break","broke"],["fix","fixed"],["deploy","deployed"],["write","wrote"]];
+const S5={q:shuffle(VB),i:0,verb(){const v=this.q[this.i++%this.q.length];$('#v5').textContent=v[0];$('#p5').textContent='';setTimeout(()=>$('#p5').textContent='→ '+v[1],2500)}};
+/* 6 */
+const TOP=["night shifts","your first IT job","working from the office","Jira / Confluence","managing people","code reviews","stand-ups in English","working with US clients","on-call duty","learning a new language","waking up early","your commute","working with juniors","remote work"];
+const S6={idea(){$('#i6').textContent=R(TOP)}};
+$('#f6').innerHTML=["Why did you stop?","How long did it take you to get used to it?","What was the hardest part?","Do you miss it?","What would you do differently now?","Was it your decision or your company’s?"].map(x=>`<span>${x}</span>`).join('');
+/* 7 */
+const AB=["FYI","EOD","EOW","ETA","OOO","WIP","PTAL","TL;DR","ack","+1","IMO","nit","LGTM"];
+const PH=["get the hang of","dive straight in","ease","reach out","follow up","check in","touch base","get back to","keep it","in the midst of","drill down","latch onto","stick to","come up with","stuck","keep you posted","no rush","pick your brain","finding my feet","bear with"];
+$('#upd').addEventListener('input',()=>{const v=$('#upd').value,lv=v.toLowerCase();const lines=v.split('\n').filter(x=>x.trim()).length;const ab=AB.filter(a=>new RegExp('(^|[^A-Za-z])'+a.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^A-Za-z])').test(v));const ph=PH.filter(p=>lv.includes(p));
+const bad=[];if(/\bi am (check|use|work|go|do|have|like|start|think|want)\b/.test(lv))bad.push('“I am + verb” → I check / I’m checking');if(/\byesterday i (do|go|fix|find|start|make|send)\b/.test(lv))bad.push('Yesterday → past: did / went / fixed…');if(/\bdecided? \w+ing\b|\bdecided? (buy|go|fix|start|make)\b/.test(lv))bad.push('decide + to + verb');
+const ok=(b)=>b?'✅':'⬜';$('#chk7').innerHTML=`${ok(lines>=3)} 3 lines (${lines}) &nbsp; ${ok(ab.length>=3)} 3 abbreviations (${ab.join(', ')||'–'}) &nbsp; ${ok(ph.length>=1)} a phrase from 17.12 (${ph.join(', ')||'–'})`+bad.map(b=>`<div style="color:var(--bad)">⚠ ${b}</div>`).join('')});
+/* ERROR LOG */
+const ERR={k:'sp2412:err',l(){try{return JSON.parse(localStorage.getItem(this.k)||'[]')}catch(e){return[]}},s(a){try{localStorage.setItem(this.k,JSON.stringify(a))}catch(e){}this.r()},
+toggle(){$('#errpanel').classList.toggle('on')},add(){const a=this.l(),s=$('#e_said').value.trim();if(!s)return;a.push({s,o:$('#e_ok').value.trim(),t:$('#e_tag').value,g:TABS[[...nav.children].findIndex(b=>b.classList.contains('on'))]});$('#e_said').value='';$('#e_ok').value='';this.s(a);$('#e_said').focus()},
+clear(){if(confirm('Clear the error log?'))this.s([])},
+copy(){const a=this.l();const txt='Taras · speaking 24.12 · errors\n'+a.map(e=>`[${e.t}] ${e.s} → ${e.o}  (${e.g})`).join('\n');navigator.clipboard.writeText(txt).then(()=>alert('Copied – paste it into the chat for the feedback.'))},
+r(){const a=this.l();$('#errn').textContent=a.length?'· '+a.length:'';const c={};a.forEach(e=>c[e.t]=(c[e.t]||0)+1);$('#e_pat').innerHTML=Object.entries(c).sort((x,y)=>y[1]-x[1]).map(([t,n])=>`<div class="pat"><span>${t}</span><b>${n}</b></div>`).join('');
+$('#e_list').innerHTML=a.slice().reverse().map(e=>`<div style="font-size:14px;padding:4px 0;border-bottom:1px solid var(--line)"><span class="wrong">${e.s}</span> → <span class="right">${e.o}</span> <span class="mut">· ${e.t}</span></div>`).join('')}};
+ERR.r();$('#e_ok').addEventListener('keydown',e=>{if(e.key==='Enter')ERR.add()});
+</script>
+</body>
+</html>
